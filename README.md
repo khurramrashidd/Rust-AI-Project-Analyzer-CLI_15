@@ -108,14 +108,8 @@ D:\Projects\MyApp
 ## 📸 Example
 
 ```
-Enter project path:
-D:\Projects\MyApp
+<img width="1486" height="637" alt="image" src="https://github.com/user-attachments/assets/1b575f9e-92d6-4094-a921-3c82be1d2f9c" />
 
-Project Analysis:
-- Summary: This project implements...
-- Issues: Missing error handling...
-- Improvements: Use modular structure...
-```
 
 ---
 
